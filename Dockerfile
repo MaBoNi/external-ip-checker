@@ -1,5 +1,5 @@
 # Use a lightweight PHP image with Apache
-FROM php:8.6.0RC7-apache
+FROM php:8.6.0-apache
 
 # Copy source code into the container
 COPY ./src /var/www/html
